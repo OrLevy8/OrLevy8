@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="profile.png" alt="Or Levy" width="170" style="border-radius: 50%;" />
+  <img src="profile.png" alt="Or Levy" width="170" />
   <h1>Hi there, I'm Or Levy 👋</h1>
   <p>
     <a href="https://www.linkedin.com/in/or-levy4"><img src="https://img.shields.io/badge/LinkedIn-Or%20Levy-0A66C2?style=flat&logo=linkedin" alt="LinkedIn" /></a>
