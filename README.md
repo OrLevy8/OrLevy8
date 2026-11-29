@@ -33,18 +33,19 @@ Multi-disciplinary Electronics Engineering student with strong hands-on experien
 | Discipline | Technologies & Tools |
 | :--- | :--- |
 | **FPGA & Digital Design** | VHDL, Verilog, SystemVerilog, Xilinx Vivado, ModelSim, Artix-7, Basys3, FSM Design, CDC, STA |
-| **Embedded Systems & Firmware** | Embedded C, C++, Python, Assembly, ESP32, ADuC841, UART, I2C, SPI, Hardware Interrupts & Timers |
-| **Hardware, PCB & Simulation** | KiCad, LTspice, Schematic Design & PCB Layout, ADC/DAC Interfacing, Mixed-Signal Systems, CST |
-| **DSP, Control & Communications** | DSP Algorithms, LMS Adaptive Filtering, Analog & Digital Modulation, Filter Design, RF & Antennas |
-| **Lab Instrumentation** | Digital Storage Oscilloscope (DSO), Spectrum & Network Analyzers, RF Signal Generators |
+| **Embedded Systems & Firmware** | Embedded C, C++, Python, Assembly, ESP32, ADuC841, Keil µVision, UART, I2C, SPI, Hardware Interrupts & Timers |
+| **Hardware, PCB & Simulation** | KiCad, LTspice, Schematic Design & PCB Layout, ADC/DAC Interfacing, Mixed-Signal Systems, CST Studio |
+| **DSP, Control & Communications** | MATLAB & Simulink, DSP Algorithms, LMS Adaptive Filtering, Analog & Digital Modulation, Filter Design, RF & Antennas |
+| **Lab Instrumentation** | Digital Storage Oscilloscope (DSO), Logic Analyzer, Spectrum & Network Analyzers, RF Signal Generators |
 
 ---
 
 ### 🚀 Highlighted Engineering Projects
 
-* **[ESP32 Sine Generator & Live Oscilloscope](https://github.com/OrLevy8/esp32-sine-generator-scope):** Real-time DAC sine wave generator (0–1kHz) and dual-ADC digital oscilloscope with 10kHz UART streaming and a custom PyQt5 GUI featuring automatic peak/trough cursors.
-* **FPGA Smart Traffic Light Controller (Vivado / VHDL / Artix-7):** Architected a multi-phase FSM controller, resolved asynchronous inputs with multi-stage synchronizers, and achieved timing closure at 100MHz.
-* **FPGA Multi-Stage Digital Clock (Basys3 / VHDL):** Modular bottom-up digital clock design with 100MHz-to-1Hz cascaded frequency dividers and multiplexed 7-segment display logic.
+* **[FPGA Smart Traffic Light Controller (Vivado / VHDL / Artix-7)](https://github.com/OrLevy8/basys3-traffic-light-controller):** Architected a synchronous dual-direction multi-phase FSM controller on Basys 3, resolved asynchronous inputs with multi-stage synchronizers, and achieved timing closure at 100MHz.
+* **[FPGA Multi-Stage Digital Clock (Basys 3 / VHDL)](https://github.com/OrLevy8/basys3-real-time-clock):** Modular bottom-up 24-hour real-time clock design with synchronous load, 100MHz-to-1Hz cascaded frequency dividers, and dual multiplexed 7-segment display logic.
+* **[Real-Time FIR Filter & Embedded DSP (ADuC841 / Bare-Metal C)](https://github.com/OrLevy8/aduc841-realtime-fir-filter):** Interrupt-driven 11-tap FIR low-pass filter on an 8051-core microcontroller using fixed-point arithmetic, an O(1) circular buffer in internal RAM, and dual-DAC live oscilloscope verification.
+* **[ESP32 Sine Generator & Live Oscilloscope (ESP32 / PyQt5)](https://github.com/OrLevy8/esp32-sine-generator-scope):** Real-time DAC sine wave generator (0–1kHz) and dual-ADC digital oscilloscope with 10kHz UART streaming and a custom PyQt5 GUI featuring automatic peak/trough cursors.
 * **100kHz Real-Time DAQ & Oscilloscope (ADuC841):** Microcontroller-based DAQ implementing rising-edge hardware triggers, optimized indirect memory buffering, and real-time UART streaming validating Nyquist-Shannon limits.
 
 ---
